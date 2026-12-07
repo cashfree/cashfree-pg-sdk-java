@@ -53,7 +53,7 @@ import com.cashfree.pg.JSON;
  * VBA simulation contains VBA and remitter information for simulation.
  */
 @Schema(description = "VBA simulation contains VBA and remitter information for simulation.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class VBASimulationRequest {
   public static final String SERIALIZED_NAME_VBA_IFSC = "vba_ifsc";
   @SerializedName(SERIALIZED_NAME_VBA_IFSC)

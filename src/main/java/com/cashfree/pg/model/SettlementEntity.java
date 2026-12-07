@@ -53,7 +53,7 @@ import com.cashfree.pg.JSON;
  * Settlement entity object.
  */
 @Schema(description = "Settlement entity object.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class SettlementEntity {
   public static final String SERIALIZED_NAME_CF_PAYMENT_ID = "cf_payment_id";
   @SerializedName(SERIALIZED_NAME_CF_PAYMENT_ID)

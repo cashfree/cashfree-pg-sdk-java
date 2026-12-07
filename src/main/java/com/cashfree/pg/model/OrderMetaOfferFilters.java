@@ -54,7 +54,7 @@ import com.cashfree.pg.JSON;
  * Allow or deny specific offers.
  */
 @Schema(description = "Allow or deny specific offers.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class OrderMetaOfferFilters {
   /**
    * Defines whether to allow or deny the specified offers.

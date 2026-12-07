@@ -52,7 +52,7 @@ import com.cashfree.pg.JSON;
  * Terminal Data in the create order response.
  */
 @Schema(description = "Terminal Data in the create order response.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class TerminalData {
   public static final String SERIALIZED_NAME_AGENT_MOBILE_NUMBER = "agent_mobile_number";
   @SerializedName(SERIALIZED_NAME_AGENT_MOBILE_NUMBER)
