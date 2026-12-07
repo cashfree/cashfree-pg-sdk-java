@@ -53,7 +53,7 @@ import com.cashfree.pg.JSON;
  * banktransfer payment method.
  */
 @Schema(description = "banktransfer payment method.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class BanktransferPaymentMethod {
   public static final String SERIALIZED_NAME_BANKTRANSFER = "banktransfer";
   @SerializedName(SERIALIZED_NAME_BANKTRANSFER)

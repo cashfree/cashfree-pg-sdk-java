@@ -55,7 +55,7 @@ import com.cashfree.pg.JSON;
  * Specify the required configurations for this feature.
  */
 @Schema(description = "Specify the required configurations for this feature.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class ProductDetails {
   public static final String SERIALIZED_NAME_ENABLED = "enabled";
   @SerializedName(SERIALIZED_NAME_ENABLED)

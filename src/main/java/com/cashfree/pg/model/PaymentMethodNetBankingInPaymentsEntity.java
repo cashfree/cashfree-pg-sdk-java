@@ -53,7 +53,7 @@ import com.cashfree.pg.JSON;
  * Netbanking payment method object for pay.
  */
 @Schema(description = "Netbanking payment method object for pay.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class PaymentMethodNetBankingInPaymentsEntity {
   public static final String SERIALIZED_NAME_NETBANKING = "netbanking";
   @SerializedName(SERIALIZED_NAME_NETBANKING)

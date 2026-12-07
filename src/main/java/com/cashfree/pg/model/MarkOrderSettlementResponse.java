@@ -53,7 +53,7 @@ import com.cashfree.pg.JSON;
  * Response returned after successfully marking an order for settlement.
  */
 @Schema(description = "Response returned after successfully marking an order for settlement.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class MarkOrderSettlementResponse {
   public static final String SERIALIZED_NAME_ORDER_ID = "order_id";
   @SerializedName(SERIALIZED_NAME_ORDER_ID)

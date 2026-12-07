@@ -53,7 +53,7 @@ import com.cashfree.pg.JSON;
  * Complete object for the authorize only api that uses authorization data object.
  */
 @Schema(description = "Complete object for the authorize only api that uses authorization data object.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class PayOrderAuthorizeOnlyRequest {
   public static final String SERIALIZED_NAME_PAYMENT_SESSION_ID = "payment_session_id";
   @SerializedName(SERIALIZED_NAME_PAYMENT_SESSION_ID)

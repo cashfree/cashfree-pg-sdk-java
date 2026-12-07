@@ -52,7 +52,7 @@ import com.cashfree.pg.JSON;
  * Offer meta response details object.
  */
 @Schema(description = "Offer meta response details object.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class OfferMetaResponse {
   public static final String SERIALIZED_NAME_OFFER_CODE = "offer_code";
   @SerializedName(SERIALIZED_NAME_OFFER_CODE)

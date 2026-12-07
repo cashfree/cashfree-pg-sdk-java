@@ -54,7 +54,7 @@ import com.cashfree.pg.JSON;
  * Request body to fetch subscription eligibile payment method details.
  */
 @Schema(description = "Request body to fetch subscription eligibile payment method details.")
-@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-11-17T08:40:22.581020108Z[GMT]")
+@javax.annotation.Generated(value = "org.openapitools.codegen.languages.JavaClientCodegen", date = "2026-12-07T09:53:59.083954392Z[GMT]")
 public class SubscriptionEligibilityRequest {
   public static final String SERIALIZED_NAME_QUERIES = "queries";
   @SerializedName(SERIALIZED_NAME_QUERIES)
